@@ -4,5 +4,6 @@
 3. Munurinn á milli digital pinnunum og analog pinnunum er sá að digital pinnarnir geta stjórnað hlutum eins og að láta LEDs blikka, hlusta eftir rofum eða tengja flóknari íhluti. Analog pinnarnir eru notaðir til þess að lesa sensora.
 4. Það getur verið notað til þess að stjórna ljósstigi LEDs, hraða DC mótors eða til þess að fá analog output.
 ### Files fyrir verkefni 4.2 og 4.3
-[ok](
+[Verkefni 4.2](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/arduino-4.2_nov05a.ino)
+[Verkefni 5]()
 ### Vídjó af verkefni 4.2 og 4.3 í gangi
