@@ -1,1 +1,2 @@
-Welcome to the Verkefni-4_VERK1VS wiki!
+* Svör við spurningum úr verkefni 4:
+  *[verkefni 4]()
