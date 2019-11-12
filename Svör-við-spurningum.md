@@ -6,6 +6,6 @@
 ### Arduino files með kóða fyrir verkefni 4.2 og 4.3
 * [Verkefni 4.2](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/arduino-4.2_nov05a.ino)
 * [Verkefni 4.3](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/arduino-4.3_nov05a.ino)
-### Vídjó af verkefni 4.2 og 4.3 í gangi
+### Vídjó af verkefni 4.2 og 4.3 í gangi (Þú verður að ýta á view raw)
 * [Verkefni 4.2](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/IMG_31274273.MOV)
 * [Verkefni 4.3](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/IMG-1042%20(1).MOV)
