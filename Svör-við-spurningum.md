@@ -5,5 +5,5 @@
 4. Það getur verið notað til þess að stjórna ljósstigi LEDs, hraða DC mótors eða til þess að fá analog output.
 ### Files fyrir verkefni 4.2 og 4.3
 [Verkefni 4.2](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/arduino-4.2_nov05a.ino)
-[Verkefni 5]()
+[Verkefni 5](https://github.com/SiggiMatti/Verkefni-4_VERK1VS/blob/master/arduino-4.3_nov05a.ino)
 ### Vídjó af verkefni 4.2 og 4.3 í gangi
