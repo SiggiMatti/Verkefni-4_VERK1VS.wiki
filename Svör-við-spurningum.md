@@ -3,4 +3,6 @@
 2. Gagnapinni 13 er sérstakur því að hann er líka tengdur við L LED sem er LED á arduino borðinu sem að þú getur stjórnað. Þú getur notað þennan pinna án þess að hafa áhrif á Arduinoinn, en L LEDið mun blikka á sama tíma.
 3. Munurinn á milli digital pinnunum og analog pinnunum er sá að digital pinnarnir geta stjórnað hlutum eins og að láta LEDs blikka, hlusta eftir rofum eða tengja flóknari íhluti. Analog pinnarnir eru notaðir til þess að lesa sensora.
 4. Það getur verið notað til þess að stjórna ljósstigi LEDs, hraða DC mótors eða til þess að fá analog output.
+### Files fyrir verkefni 4.2 og 4.3
+[ok](
 ### Vídjó af verkefni 4.2 og 4.3 í gangi
